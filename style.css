@@ -145,6 +145,21 @@ li { margin-bottom: 6px; }
     radial-gradient(circle 19vw at 95% 7%, rgba(125,204,255,0.60) 99.7%, transparent),
     radial-gradient(circle 12.5vw at 2% 60%, rgba(255,185,96,0.38) 99.5%, transparent),
     radial-gradient(circle 18.5vw at 10% 88%, rgba(125,204,255,0.60) 99.7%, transparent);
+  /* Hero and boxes section: the right-hand circles join into one */
+.hero {
+  background-image:
+    radial-gradient(circle 11.5vw at -4% 32%, rgba(255,185,96,0.50) 99.5%, transparent),
+    radial-gradient(circle 19vw at 5% 7%, rgba(125,204,255,0.60) 99.7%, transparent),
+    radial-gradient(circle 12.5vw at 98% calc(100% - 5vw), rgba(255,185,96,0.38) 99.5%, transparent),
+    radial-gradient(circle 18.5vw at 90% 100%, rgba(125,204,255,0.60) 99.7%, transparent);
+}
+#overview {
+  background-image:
+    radial-gradient(circle 12.5vw at 98% -5vw, rgba(255,185,96,0.38) 99.5%, transparent),
+    radial-gradient(circle 18.5vw at 90% 0, rgba(125,204,255,0.60) 99.7%, transparent),
+    radial-gradient(circle 12.5vw at 2% 60%, rgba(255,185,96,0.38) 99.5%, transparent),
+    radial-gradient(circle 18.5vw at 10% 88%, rgba(125,204,255,0.60) 99.7%, transparent);
+}
 }
 /* Same soft circles on the topic pages */
 .subpage {
